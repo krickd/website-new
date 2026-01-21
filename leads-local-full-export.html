@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leads Local - B2B Lead Generation That Actually Works</title>
+    <meta name="description" content="Generate qualified B2B leads delivered straight to your inbox. No ads, no SEO, no cold calling. Proven results across 30+ industries.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <style>
+        /* Custom CSS and Animations */
+        :root {
+            --background: #0f172a;
+            --foreground: #f8fafc;
+            --primary: #8b5cf6;
+            --secondary: #6366f1;
+        }
+
+        body {
+            background-color: var(--background);
+            color: var(--foreground);
+            font-family: system-ui, -apple-system, sans-serif;
+        }
+
+        .gradient-purple-blue {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+        }
+
+        .gradient-text-purple-blue {
+            background: linear-gradient(135deg, #a855f7 0%, #6366f1 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .animate-gradient-shift {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 50%, #a855f7 100%);
+            background-size: 200% 200%;
+            animation: gradient-shift 6s ease infinite;
+        }
+
+        @keyframes gradient-shift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .animate-float {
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .animate-fade-in-up {
+            animation: fade-in-up 0.8s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes fade-in-up {
+            0% {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .animate-slide-in-left {
+            animation: slide-in-left 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes slide-in-left {
+            0% {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .animate-slide-in-right {
+            animation: slide-in-right 1s ease-out forwards;
+            opacity: 0;
+        }
+
+        @keyframes slide-in-right {
+            0% {
+                transform: translateX(100px);
+                opacity: 0;
+            }
+            100% {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-3px);
+        }
+
+        .hover-lift {
+            transition: transform 0.2s ease;
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #1e293b;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #8b5cf6;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #7c3aed;
+        }
+
+        /* Button styles */
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #8b5cf6 0%, #6366f1 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(139, 92, 246, 0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 2px solid #475569;
+            color: #cbd5e1;
+        }
+
+        .btn-outline:hover {
+            background: #1e293b;
+            border-color: #8b5cf6;
+        }
+
+        /* Card styles */
+        .card {
+            background: #1e293b;
+            border-radius: 1rem;
+            padding: 2rem;
+            border: 1px solid #334155;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: #8b5cf6;
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(139, 92, 246, 0.2);
+        }
+
+        /* FAQ accordion */
+        .faq-item {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 0.75rem;
+            margin-bottom: 1rem;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: #f8fafc;
+        }
+
+        .faq-question:hover {
+            background: #334155;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+            color: #cbd5e1;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 1.5rem 1.5rem 1.5rem;
+        }
+
+        .faq-icon {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Typing cursor animation */
+        .typing-cursor {
+            animation: blink 0.7s infinite;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        /* Responsive utilities */
+        @media (max-width: 768px) {
+            .card {
+                padding: 1.5rem;
+            }
+            
+            .btn {
+                padding: 0.625rem 1.25rem;
+                font-size: 0.875rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white">
+    
+    <!-- Header -->
+    <header class="fixed top-0 w-full bg-slate-900/95 backdrop-blur-sm border-b border-slate-700 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold hover:opacity-80 transition-opacity">
+                        <span class="text-white">Leads</span><span class="gradient-text-purple-blue">Local</span>
+                    </a>
+                </div>
+
+                <nav class="hidden lg:flex items-center space-x-6">
+                    <a href="#results" class="text-slate-300 hover:text-purple-400 transition-colors text-sm">Results</a>
+                    <a href="#how-it-works" class="text-slate-300 hover:text-purple-400 transition-colors text-sm">Process</a>
+                    <a href="#services" class="text-slate-300 hover:text-purple-400 transition-colors text-sm">Services</a>
+                    <a href="#case-studies" class="text-slate-300 hover:text-purple-400 transition-colors text-sm">Case Studies</a>
+                    <a href="#why-us" class="text-slate-300 hover:text-purple-400 transition-colors text-sm">Why Us</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <a href="https://app.leadslocal.io" target="_blank" rel="noopener noreferrer">
+                        <button class="btn btn-outline hidden sm:inline-flex">Login</button>
+                    </a>
+                    <button onclick="scrollToCalendar()" class="btn btn-primary animate-gradient-shift px-6 py-2.5 font-semibold shadow-lg">
+                        Book My Free Growth Audit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="pt-24 pb-16 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/4 left-1/10 w-12 h-12 bg-gradient-to-r from-purple-600/10 to-blue-600/10 rounded-full blur-lg animate-float"></div>
+            <div class="absolute top-3/5 right-1/10 w-10 h-10 bg-gradient-to-r from-blue-500/8 to-purple-500/8 rounded-full blur-md animate-float" style="animation-delay: 2s;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8 animate-slide-in-left">
+                    <div class="space-y-6">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                            <div class="text-white font-bold">Generate Up To</div>
+                            <div class="gradient-text-purple-blue font-black text-5xl sm:text-6xl lg:text-7xl">$1.3M in Pipeline</div>
+                            <div class="text-white font-bold">Every Month</div>
+                            <div class="text-sm text-slate-400 mt-2 font-normal">*Based on actual client results</div>
+                        </h1>
+
+                        <div class="space-y-2">
+                            <p class="text-lg lg:text-xl text-white font-semibold">Qualified Leads Delivered Straight To Your Inbox.</p>
+                            <p class="text-lg lg:text-xl text-white font-semibold">No Ads. No SEO. No Cold Calling.</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button onclick="scrollToCalendar()" class="btn btn-primary w-full sm:w-auto text-lg px-8 py-4 shadow-xl hover-lift">
+                            See If My Market Is Available
+                            <svg class="inline-block ml-2 w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="animate-slide-in-right" style="animation-delay: 1s;">
+                    <div class="card hover-lift">
+                        <div class="space-y-6">
+                            <div class="text-center">
+                                <h3 class="text-lg font-semibold text-white mb-4 flex items-center justify-center">
+                                    <svg class="w-5 h-5 mr-2 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path>
+                                    </svg>
+                                    Our Track Record
+                                </h3>
+                            </div>
+
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="text-center p-4 bg-slate-900 rounded-lg hover:bg-slate-700 transition-all">
+                                    <div class="text-2xl font-bold gradient-text-purple-blue">$53.2M</div>
+                                    <div class="text-sm text-slate-400">Client Revenue Generated</div>
+                                </div>
+                                <div class="text-center p-4 bg-slate-900 rounded-lg hover:bg-slate-700 transition-all">
+                                    <div class="text-2xl font-bold gradient-text-purple-blue">8.2x</div>
+                                    <div class="text-sm text-slate-400">Average ROI</div>
+                                </div>
+                                <div class="text-center p-4 bg-gradient-to-br from-purple-900/20 to-blue-900/20 rounded-lg hover:scale-105 transition-all">
+                                    <div class="text-3xl font-bold gradient-text-purple-blue">27,981</div>
+                                    <div class="text-sm text-purple-300 font-semibold">Leads Generated This Year</div>
+                                </div>
+                                <div class="text-center p-4 bg-slate-900 rounded-lg hover:bg-slate-700 transition-all">
+                                    <div class="text-2xl font-bold gradient-text-purple-blue">247</div>
+                                    <div class="text-sm text-slate-400">Active Clients</div>
+                                </div>
+                            </div>
+
+                            <div class="text-center pt-4 border-t border-slate-700">
+                                <div class="flex items-center justify-center space-x-2 text-sm text-slate-400">
+                                    <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                                    <span>Results updated in real-time</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-slate-800/50 backdrop-blur-sm border border-purple-500/20 rounded-lg p-4">
+                                <div class="flex items-start space-x-3">
+                                    <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full flex items-center justify-center text-white font-bold flex-shrink-0">
+                                        JL
+                                    </div>
+                                    <div>
+                                        <div class="flex items-center space-x-1 mb-1">
+                                            <svg class="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                            <svg class="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                            <svg class="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                            <svg class="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                            <svg class="w-4 h-4 fill-yellow-400" viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+                                        </div>
+                                        <p class="text-white font-medium italic text-sm leading-relaxed">
+                                            "Our investment ROI was achieved for the entire year in the first couple months with Leads Local, this is a business owner's dream."
+                                        </p>
+                                        <p class="text-purple-300 text-sm mt-1">— Jamal Lally, FloodPros</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 bg-slate-900 border-t-2 border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text-purple-blue">How we turn your local market</span>
+                </h2>
+                <h2 class="text-4xl md:text-5xl font-bold text-white">
+                    into a predictable revenue machine
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Step 1 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">01</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Target</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        We identify your most profitable territories right down to the zip code and uncover every decision-maker using Google Maps, LinkedIn, and company websites. We filter and clean this data into a verified database so every campaign starts laser-focused and accurate.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">02</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Build & Prepare</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        While building your database, we also set up branded dedicated email accounts. Our proprietary warming and monitoring system ensures 99.97% inbox deliverability so every campaign starts strong and ready to scale.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">03</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Launch</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        With the foundation in place, we deploy outreach campaigns built on proven, conversion-optimized sequences. Each message is designed to land in the inbox, capture attention from the right buyers and convert interested leads into booked meetings.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">04</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Engage</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        We continuously optimize subject lines, timing, and messaging angles to maximize replies. By constantly refining campaigns, we keep your pipeline full of qualified prospects that are actively looking for your services.
+                    </p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">05</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Manage</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        Our inbox specialists monitor every reply in real time handling objections, follow-ups, and scheduling. This ensures no opportunity slips away and every interested lead moves closer to becoming a booked call.
+                    </p>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="card">
+                    <div class="text-purple-400 text-6xl font-bold mb-4">06</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Deliver</h3>
+                    <p class="text-slate-300 leading-relaxed">
+                        You receive complete lead packages including name, contact info, and context delivered directly to your inbox. All you need to do is show up, run the call, and close the deal. We hand you the layup.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-slate-800 border-t-2 border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text-purple-blue">Choose Your Growth Strategy</span>
+                </h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Scalable lead generation solutions designed for high-ticket B2B service businesses
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mb-12">
+                <!-- Service 1 -->
+                <div class="card text-center">
+                    <div class="text-purple-400 text-5xl mb-4">💼</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Direct Job Campaigns</h3>
+                    <p class="text-slate-300 mb-6">Target decision-makers actively seeking your specific services</p>
+                    <div class="text-4xl font-bold gradient-text-purple-blue mb-4">$2,997</div>
+                    <p class="text-slate-400 text-sm mb-6">per month</p>
+                    <ul class="text-left space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Campaign setup & strategy</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">10 dedicated email accounts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">3,000 monthly contacts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Inbox management included</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToCalendar()" class="btn btn-primary w-full">Get Started</button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="card text-center border-2 border-purple-500">
+                    <div class="bg-gradient-to-r from-purple-600 to-blue-600 text-white text-xs font-bold py-1 px-3 rounded-full inline-block mb-4">
+                        MOST POPULAR
+                    </div>
+                    <div class="text-purple-400 text-5xl mb-4">🤝</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Referral Partnerships</h3>
+                    <p class="text-slate-300 mb-6">Build strategic partnerships with complementary businesses</p>
+                    <div class="text-4xl font-bold gradient-text-purple-blue mb-4">$3,997</div>
+                    <p class="text-slate-400 text-sm mb-6">per month</p>
+                    <ul class="text-left space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Everything in Direct Jobs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Partnership strategy & outreach</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">5,000 monthly contacts</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Dedicated account manager</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToCalendar()" class="btn btn-primary w-full">Get Started</button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="card text-center">
+                    <div class="text-purple-400 text-5xl mb-4">🚀</div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Full-Service Management</h3>
+                    <p class="text-slate-300 mb-6">Complete white-glove lead generation and appointment setting</p>
+                    <div class="text-4xl font-bold gradient-text-purple-blue mb-4">$5,997</div>
+                    <p class="text-slate-400 text-sm mb-6">per month</p>
+                    <ul class="text-left space-y-3 mb-6">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Everything in Referral</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">2x outreach volume included</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Full appointment setting</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-green-400 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span class="text-slate-300">Priority support & optimization</span>
+                        </li>
+                    </ul>
+                    <button onclick="scrollToCalendar()" class="btn btn-primary w-full">Get Started</button>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button onclick="scrollToCalendar()" class="btn btn-primary text-lg px-10 py-4 shadow-xl">
+                    Start Scaling with Predictable Demand
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="py-20 bg-slate-900 border-t-2 border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text-purple-blue">Real Results from Real Businesses</span>
+                </h2>
+                <p class="text-xl text-slate-300">See how we've transformed our clients' lead generation</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Case Study 1: FloodPros -->
+                <div class="card">
+                    <div class="mb-6">
+                        <div class="text-3xl font-bold gradient-text-purple-blue mb-2">FloodPros</div>
+                        <div class="text-slate-400">Water Damage Restoration</div>
+                    </div>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Opportunities Generated</span>
+                            <span class="font-bold text-purple-400">315</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Closed Deals</span>
+                            <span class="font-bold text-purple-400">47</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gradient-to-r from-purple-900/30 to-blue-900/30 rounded">
+                            <span class="text-white font-semibold">$2.1M in Revenue</span>
+                            <span class="text-green-400 font-bold">+940% ROI</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 italic mb-4">
+                        "Our investment ROI was achieved for the entire year in the first couple months with Leads Local, this is a business owner's dream."
+                    </p>
+                    <p class="text-purple-400 text-sm">— Jamal Lally, Owner</p>
+                </div>
+
+                <!-- Case Study 2: Western Montana Roofing -->
+                <div class="card">
+                    <div class="mb-6">
+                        <div class="text-3xl font-bold gradient-text-purple-blue mb-2">Western Montana Roofing</div>
+                        <div class="text-slate-400">Commercial Roofing</div>
+                    </div>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Leads Delivered</span>
+                            <span class="font-bold text-purple-400">126</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Closed Projects</span>
+                            <span class="font-bold text-purple-400">14</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gradient-to-r from-purple-900/30 to-blue-900/30 rounded">
+                            <span class="text-white font-semibold">$1.8M Revenue</span>
+                            <span class="text-green-400 font-bold">Undeniable</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 italic mb-4">
+                        "Results speak for themselves. 126 qualified leads, 14 closed projects, $1.8M in revenue. Best investment we made this year."
+                    </p>
+                    <p class="text-purple-400 text-sm">— Sarah Martinez, Operations Manager</p>
+                </div>
+
+                <!-- Case Study 3: Lower Mainland Roofing -->
+                <div class="card">
+                    <div class="mb-6">
+                        <div class="text-3xl font-bold gradient-text-purple-blue mb-2">Lower Mainland Roofing</div>
+                        <div class="text-slate-400">Commercial Roofing</div>
+                    </div>
+                    <div class="space-y-4 mb-6">
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Leads Generated</span>
+                            <span class="font-bold text-purple-400">260</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-slate-900 rounded">
+                            <span class="text-slate-300">Projects Won</span>
+                            <span class="font-bold text-purple-400">18+</span>
+                        </div>
+                        <div class="flex justify-between items-center p-3 bg-gradient-to-r from-purple-900/30 to-blue-900/30 rounded">
+                            <span class="text-white font-semibold">$8M in Work</span>
+                            <span class="text-green-400 font-bold">Still Processing</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 italic mb-4">
+                        "These guys are awesome. I'm buried in good leads. In 10 days we made contact with over 100 good leads and started proposals on $4M in work."
+                    </p>
+                    <p class="text-purple-400 text-sm">— Carl Inkman, Owner</p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="/case-studies" class="btn btn-outline text-lg px-8 py-3">
+                    View All Case Studies
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 bg-slate-700 relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden pointer-events-none">
+            <div class="absolute top-20 left-10 w-64 h-64 bg-purple-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text-purple-blue">Frequently Asked Questions</span>
+                </h2>
+            </div>
+
+            <div class="space-y-4">
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>What makes you different from HomeAdvisor or Angi?</span>
+                        <svg class="faq-icon w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Those companies sell the same lead to multiple contractors. We deliver exclusive leads straight to your inbox that are yours alone. No bidding wars, no wasted time.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>What if my market is already taken?</span>
+                        <svg class="faq-icon w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        We only work with one client per niche per market. If your spot is open, you can lock it in before your competitor does. Once it's taken, it's gone.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>How soon will I see results?</span>
+                        <svg class="faq-icon w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Most clients start seeing qualified leads in the first 2–3 weeks after launch. Some close deals within the first 30 days.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>What if this doesn't work in my industry?</span>
+                        <svg class="faq-icon w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        We've generated $53M+ in closed deals across 30+ industries. During your Growth Audit, we'll show you data from your niche before you commit.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>Are the leads really qualified?</span>
+                        <svg class="faq-icon w-6 h-6 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                        </svg>
+                    </div>
+                    <div class="faq-answer">
+                        Yes. Every lead has replied to our outreach showing interest and are either seeking a quote, a call, or an in-person meeting. These aren't cold lists—they're warm opportunities ready to convert.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scarcity Section -->
+    <section class="py-20 bg-slate-900 border-t-2 border-slate-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                    <span class="text-white">Why Waiting Costs More</span>
+                    <br />
+                    <span class="gradient-text-purple-blue">Than Starting Now</span>
+                </h2>
+            </div>
+
+            <div class="space-y-8">
+                <div class="card">
+                    <h3 class="text-2xl font-bold text-white mb-4">Every Month You Wait:</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-red-400 text-2xl mr-3">❌</span>
+                            <span class="text-slate-300">Your competitors are capturing $50K+ in opportunities from YOUR ideal clients in YOUR market</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-400 text-2xl mr-3">❌</span>
+                            <span class="text-slate-300">Potential partnerships and referral relationships are going to businesses who showed up first</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-red-400 text-2xl mr-3">❌</span>
+                            <span class="text-slate-300">You're leaving qualified leads on the table while they work with someone else</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card bg-gradient-to-br from-purple-900/20 to-blue-900/20 border-2 border-purple-500">
+                    <h3 class="text-2xl font-bold text-white mb-4">Limited Availability by Market</h3>
+                    <p class="text-slate-300 mb-4">
+                        We only work with one business per niche in each market to avoid conflicts of interest.
+                    </p>
+                    <p class="text-lg mb-6">
+                        <span class="bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 bg-clip-text text-transparent font-bold">
+                            Once a market is taken, it's closed. Secure your spot before your competitor does.
+                        </span>
+                    </p>
+                    <button onclick="scrollToCalendar()" class="btn btn-primary w-full text-lg py-4">
+                        See If Your Market Is Available
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="book-calendar" class="py-20 bg-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">
+                    <span class="gradient-text-purple-blue">Book My Revenue Growth Strategy Call</span>
+                </h2>
+                <p class="text-xl text-slate-300">
+                    Let's analyze your market and build your custom lead generation strategy
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="aspect-video bg-slate-700 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <div class="text-6xl mb-4">📅</div>
+                        <p class="text-xl text-slate-300">Calendar Integration Placeholder</p>
+                        <p class="text-sm text-slate-400 mt-2">
+                            In production, this would be your Calendly/Cal.com embed
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="text-2xl font-bold">
+                        Leads<span class="gradient-text-purple-blue">Local</span>
+                    </div>
+                    <p class="text-slate-400">
+                        Building predictable B2B lead pipelines for high-ticket service businesses.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-semibold">Services</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#services" class="hover:text-purple-400 transition-colors">Direct Job Campaigns</a></li>
+                        <li><a href="#services" class="hover:text-purple-400 transition-colors">Referral Partnerships</a></li>
+                        <li><a href="#services" class="hover:text-purple-400 transition-colors">Full-Service Management</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-semibold">Resources</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="/case-studies" class="hover:text-purple-400 transition-colors">Case Studies</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-colors">ROI Calculator</a></li>
+                        <li><a href="#" class="hover:text-purple-400 transition-colors">Industry Reports</a></li>
+                    </ul>
+                </div>
+
+                <div class="space-y-4">
+                    <h4 class="font-semibold">Contact</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li>support@leadslocal.io</li>
+                        <li>(949) 990-5080</li>
+                        <li><a href="#book-calendar" class="hover:text-purple-400 transition-colors">Book a free consultation</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 mt-12 pt-8 text-center text-slate-400">
+                <p>&copy; 2025 Leads Local. All rights reserved. Built for results, powered by ROI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scroll to calendar
+        function scrollToCalendar() {
+            const calendar = document.getElementById('book-calendar');
+            if (calendar) {
+                calendar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+
+        // FAQ toggle
+        function toggleFAQ(element) {
+            const allItems = document.querySelectorAll('.faq-item');
+            const isActive = element.classList.contains('active');
+            
+            // Close all FAQs
+            allItems.forEach(item => item.classList.remove('active'));
+            
+            // Open clicked FAQ if it wasn't already active
+            if (!isActive) {
+                element.classList.add('active');
+            }
+        }
+
+        // Counter animation on scroll
+        function animateCounter(element, target, duration = 2000) {
+            const start = 0;
+            const increment = target / (duration / 16);
+            let current = start;
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+        // Handle hash navigation on page load
+        window.addEventListener('load', () => {
+            if (window.location.hash) {
+                setTimeout(() => {
+                    const element = document.querySelector(window.location.hash);
+                    if (element) {
+                        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                }, 100);
+            }
+        });
+    </script>
+</body>
+</html>

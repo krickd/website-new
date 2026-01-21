@@ -1,0 +1,1401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leads Local - Generate Up To $1.3M in Pipeline Every Month</title>
+    <meta name="description" content="Qualified Leads Delivered Straight To Your Inbox. No Ads. No SEO. No Cold Calling.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom animations and styles */
+        @keyframes gradient-shift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes float-delayed {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        @keyframes slide-in-left {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slide-in-right {
+            from {
+                opacity: 0;
+                transform: translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes fade-in-up {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes scroll-horizontal {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        @keyframes scroll-horizontal-reverse {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 10px rgba(168, 85, 247, 0.4); }
+            50% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.8); }
+        }
+        
+        .animate-gradient-shift {
+            background-size: 200% 200%;
+            animation: gradient-shift 3s ease infinite;
+        }
+        
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .animate-float-delayed {
+            animation: float-delayed 4s ease-in-out infinite;
+        }
+        
+        .animate-slide-in-left {
+            animation: slide-in-left 1s ease-out forwards;
+        }
+        
+        .animate-slide-in-right {
+            animation: slide-in-right 1s ease-out forwards;
+        }
+        
+        .animate-fade-in-up {
+            animation: fade-in-up 1s ease-out forwards;
+        }
+        
+        .animate-scroll-horizontal {
+            animation: scroll-horizontal 40s linear infinite;
+        }
+        
+        .animate-scroll-horizontal-reverse {
+            animation: scroll-horizontal-reverse 40s linear infinite;
+        }
+        
+        .gradient-purple-blue {
+            background: linear-gradient(135deg, #9333ea 0%, #3b82f6 100%);
+        }
+        
+        .gradient-text-purple-blue {
+            background: linear-gradient(135deg, #9333ea, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .particle-bg {
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(147, 51, 234, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+        }
+        
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hover-glow:hover {
+            box-shadow: 0 0 20px rgba(168, 85, 247, 0.5);
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Hide scrollbar for scroll animations */
+        .overflow-x-hidden::-webkit-scrollbar {
+            display: none;
+        }
+        
+        /* Typing cursor animation */
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        
+        .typing-cursor {
+            animation: blink 0.6s infinite;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white">
+    
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-900/95 backdrop-blur-sm border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-8 h-8 sm:w-10 sm:h-10 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                    </svg>
+                    <span class="text-xl sm:text-2xl font-bold">
+                        <span class="text-white">Leads</span><span class="text-purple-500">Local</span>
+                    </span>
+                </div>
+                
+                <nav class="hidden md:flex items-center space-x-6 lg:space-x-8">
+                    <a href="#case-studies" class="text-slate-300 hover:text-white transition-colors">Results</a>
+                    <a href="#how-it-works-section" class="text-slate-300 hover:text-white transition-colors">Process</a>
+                    <a href="#services" class="text-slate-300 hover:text-white transition-colors">Services</a>
+                    <a href="/case-studies" class="text-slate-300 hover:text-white transition-colors">Case Studies</a>
+                    <a href="#why-choose-us-section" class="text-slate-300 hover:text-white transition-colors">Why Us</a>
+                </nav>
+                
+                <div class="flex items-center space-x-2 sm:space-x-4">
+                    <button onclick="scrollToCalendar()" class="gradient-purple-blue text-white px-4 sm:px-6 py-2 sm:py-3 rounded-lg font-semibold text-sm sm:text-base hover:shadow-lg transition-all duration-300 hover:scale-105 animate-gradient-shift whitespace-nowrap">
+                        Book My Free Growth Audit
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-12 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 particle-bg relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute top-1/5 left-1/10 w-12 h-12 bg-gradient-to-r from-purple-600/10 to-blue-600/10 rounded-full blur-lg animate-float"></div>
+            <div class="absolute top-3/5 right-1/10 w-10 h-10 bg-gradient-to-r from-blue-500/8 to-purple-500/8 rounded-full blur-md animate-float-delayed" style="animation-delay: 1s;"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Left Column -->
+                <div class="space-y-8 animate-slide-in-left">
+                    <div class="space-y-6">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                            <div class="text-white font-bold mb-2">Generate Up To</div>
+                            <div id="pipeline-text" class="text-5xl sm:text-6xl lg:text-7xl font-black bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent mb-2">
+                                $1.3M in Pipeline
+                            </div>
+                            <div class="text-white font-bold">Every Month</div>
+                            <div class="text-sm text-slate-400 mt-2 font-normal">*Based on actual client results</div>
+                        </h1>
+                        
+                        <div class="space-y-2" style="animation-delay: 0.5s;">
+                            <p class="text-lg lg:text-xl text-white font-semibold">
+                                Qualified Leads Delivered Straight To Your Inbox.
+                            </p>
+                            <p class="text-lg lg:text-xl text-white font-semibold">
+                                No Ads. No SEO. No Cold Calling.
+                            </p>
+                        </div>
+                    </div>
+
+                    <button onclick="scrollToCalendar()" class="gradient-purple-blue hover:shadow-xl px-8 py-4 text-lg font-bold text-white rounded-lg inline-flex items-center transition-all duration-300 hover:scale-105 animate-gradient-shift">
+                        See If My Market Is Available
+                        <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <!-- Right Column - Stats Card -->
+                <div class="animate-slide-in-right" style="animation-delay: 0.3s;">
+                    <div class="bg-slate-800 rounded-2xl shadow-2xl p-8 border border-slate-700 hover-lift">
+                        <div class="text-center mb-6">
+                            <h3 class="text-lg font-semibold text-white flex items-center justify-center">
+                                <svg class="w-5 h-5 mr-2 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                                </svg>
+                                Our Track Record
+                            </h3>
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="text-center p-4 bg-slate-900 rounded-lg hover:scale-105 transition-all">
+                                <div class="text-2xl font-bold gradient-text-purple-blue">$53.2M</div>
+                                <div class="text-sm text-slate-400">Client Revenue Generated</div>
+                            </div>
+                            <div class="text-center p-4 bg-slate-900 rounded-lg hover:scale-105 transition-all">
+                                <div class="text-2xl font-bold gradient-text-purple-blue">8.2x</div>
+                                <div class="text-sm text-slate-400">Average ROI</div>
+                            </div>
+                            <div class="text-center p-4 bg-gradient-to-br from-purple-900/20 to-blue-900/20 rounded-lg hover:scale-105 transition-all">
+                                <div id="leads-counter" class="text-3xl font-bold gradient-text-purple-blue">27,981</div>
+                                <div class="text-sm text-purple-300 font-semibold">Leads Generated This Year</div>
+                            </div>
+                            <div class="text-center p-4 bg-slate-900 rounded-lg hover:scale-105 transition-all">
+                                <div class="text-2xl font-bold gradient-text-purple-blue">247</div>
+                                <div class="text-sm text-slate-400">Active Clients</div>
+                            </div>
+                        </div>
+
+                        <div class="text-center pt-4 border-t border-slate-700 mt-4">
+                            <div class="flex items-center justify-center space-x-2 text-sm text-slate-400">
+                                <div class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
+                                <span>Results updated in real-time</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-800/50 backdrop-blur-sm border border-purple-500/20 rounded-lg p-4 mt-4">
+                            <div class="flex items-start space-x-3">
+                                <div class="flex-shrink-0">
+                                    <div class="w-12 h-12 bg-gradient-to-r from-purple-500 to-blue-500 rounded-full flex items-center justify-center text-white font-bold">JL</div>
+                                </div>
+                                <div>
+                                    <div class="flex space-x-1 mb-1">
+                                        <svg class="w-4 h-4 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-4 h-4 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-4 h-4 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-4 h-4 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                        <svg class="w-4 h-4 fill-yellow-400 text-yellow-400" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                                    </div>
+                                    <p class="text-white font-medium italic text-sm leading-relaxed">
+                                        "Our investment ROI was achieved for the entire year in the first couple months with Leads Local, this is a business owner's dream."
+                                    </p>
+                                    <p class="text-purple-300 text-sm mt-1">— Jamal Lally, FloodPros</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted Across Industries Section -->
+    <section class="py-12 bg-slate-900 border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <p class="text-slate-400 mb-6 text-lg">Trusted across industries</p>
+                
+                <!-- Scrolling industries -->
+                <div class="space-y-4">
+                    <div class="overflow-hidden">
+                        <div class="animate-scroll-horizontal flex space-x-6 whitespace-nowrap">
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">HVAC</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Plumbing</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Electrical</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Roofing</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Solar Installation</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Landscaping</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Pool Services</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Pest Control</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Security Systems</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Flooring</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Painting</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Carpentry</div>
+                            <!-- Duplicate for seamless scroll -->
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">HVAC</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Plumbing</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Electrical</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Roofing</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Solar Installation</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Landscaping</div>
+                        </div>
+                    </div>
+
+                    <div class="overflow-hidden">
+                        <div class="animate-scroll-horizontal-reverse flex space-x-6 whitespace-nowrap">
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Accounting</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Legal Services</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Real Estate</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Insurance</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Financial Planning</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Energy Efficiency</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Business Lenders</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Chiropractic</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Mental Health</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Optometry</div>
+                            <!-- Duplicate for seamless scroll -->
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Accounting</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Legal Services</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Real Estate</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Insurance</div>
+                        </div>
+                    </div>
+
+                    <div class="overflow-hidden">
+                        <div class="animate-scroll-horizontal flex space-x-6 whitespace-nowrap">
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Commercial Cleaning</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Hood Cleaning</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Restoration</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Construction</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Remodeling</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Tree Services</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Junk Removal</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">IT Services</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Marketing Agencies</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">SaaS</div>
+                            <!-- Duplicate for seamless scroll -->
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Commercial Cleaning</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Hood Cleaning</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Restoration</div>
+                            <div class="text-slate-300 font-medium px-4 py-2 bg-slate-800/50 rounded-lg border border-slate-700/50 flex-shrink-0">Construction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Snapshot Section -->
+    <section id="results" class="bg-slate-800 py-16 particle-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                    Proven Results for High-Ticket Service Businesses
+                </h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Don't just take our word for it. Here's what we've delivered for businesses just like yours.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="bg-slate-900 border border-slate-700 rounded-lg p-8 hover:border-purple-500/50 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-r from-green-400 to-emerald-400 opacity-5 animate-gradient-shift"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 mx-auto mb-4">
+                                <svg class="w-full h-full text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                </svg>
+                            </div>
+                            <div class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent mb-4">$2.4M</div>
+                            <div class="text-xl font-semibold text-white mb-2">in Pipeline in 90 Days</div>
+                            <div class="text-slate-400">For a commercial roofing business</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-slate-900 border border-slate-700 rounded-lg p-8 hover:border-purple-500/50 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-r from-purple-400 to-blue-400 opacity-5 animate-gradient-shift"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 mx-auto mb-4">
+                                <svg class="w-full h-full text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent mb-4">22.4</div>
+                            <div class="text-xl font-semibold text-white mb-2">Leads Per Month</div>
+                            <div class="text-slate-400">Delivered to our clients on average</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="bg-slate-900 border border-slate-700 rounded-lg p-8 hover:border-purple-500/50 transition-all duration-300 relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-cyan-400 opacity-5 animate-gradient-shift"></div>
+                        <div class="relative z-10">
+                            <div class="w-12 h-12 mx-auto mb-4">
+                                <svg class="w-full h-full text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/>
+                                </svg>
+                            </div>
+                            <div class="text-5xl md:text-6xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent mb-4">$53.2M+</div>
+                            <div class="text-xl font-semibold text-white mb-2">in Closed Deals</div>
+                            <div class="text-slate-400">Generated for our clients</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/50 backdrop-blur-sm border border-purple-500/20 rounded-lg p-8 mb-12 animate-fade-in-up">
+                <div class="text-center">
+                    <div class="flex items-center justify-center space-x-1 mb-4">
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <svg class="w-5 h-5 text-yellow-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                    </div>
+                    <blockquote class="text-xl md:text-2xl font-medium text-white italic mb-4">
+                        "Best leads I've ever received compared to any other lead generation company."
+                    </blockquote>
+                    <cite class="text-purple-300 font-semibold">— Alina Lalic, Bright Star Cleans</cite>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works-section" class="bg-slate-900 py-16 particle-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 animate-fade-in-up">
+                <h2 class="text-4xl font-bold text-white mb-6">
+                    How We Turn Your Local Market Into a Predictable Revenue Machine
+                </h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Our battle-tested 6-step system fills your calendar with prospects who are already saying "yes, I need a quote."
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Step 1 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">1</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="10" stroke-width="2"/>
+                            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Target</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">We identify your most profitable territories right down to the zip code and uncover every decision-maker using Google Maps, LinkedIn, and company websites. We filter and clean this data into a verified database so every campaign starts laser-focused and accurate.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">2</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Build & Prepare</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">While building your database, we also set up branded dedicated email accounts. Our proprietary warming and monitoring system ensures 99.97% inbox deliverability so every campaign starts strong and ready to scale.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">3</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Launch</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">With the foundation in place, we deploy outreach campaigns built on proven, conversion-optimized sequences. Each message is designed to land in the inbox, capture attention from the right buyers and convert interested leads into booked meetings.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">4</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Engage</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">We continuously optimize subject lines, timing, and messaging angles to maximize replies. By constantly refining campaigns, we keep your pipeline full of qualified prospects that are actively looking for your services.</p>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">5</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Manage</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">Our inbox specialists monitor every reply in real time handling objections, follow-ups, and scheduling. This ensures no opportunity slips away and every interested lead moves closer to becoming a booked call.</p>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="relative bg-slate-800/50 backdrop-blur-sm border border-slate-700 rounded-xl p-6 text-center hover-lift hover-glow">
+                    <div class="absolute -top-3 -right-3 w-8 h-8 gradient-purple-blue rounded-full flex items-center justify-center text-white font-bold text-sm animate-float">6</div>
+                    <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Deliver</h3>
+                    <p class="text-slate-300 text-sm leading-relaxed">You receive complete lead packages including name, contact info, and context delivered directly to your inbox. All you need to do is show up, run the call, and close the deal. We hand you the layup.</p>
+                </div>
+            </div>
+
+            <div class="text-center">
+                <button onclick="scrollToCalendar()" class="gradient-purple-blue hover:shadow-xl text-white px-8 py-4 text-lg font-semibold rounded-lg inline-flex items-center transition-all duration-300 hover:scale-105 animate-gradient-shift hover-glow">
+                    See How This Process Would Work for Your Business
+                    <svg class="ml-2 h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services/Pricing Section -->
+    <section id="services" class="py-20 bg-gradient-to-br from-slate-800 via-slate-700 to-slate-800 border-t-2 border-purple-500/50 particle-bg relative overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-r from-purple-500/5 via-transparent to-blue-500/5"></div>
+        <div class="absolute top-0 left-1/4 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl animate-pulse" style="animation-delay: 1s;"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center space-y-4 mb-16">
+                <h2 class="text-4xl font-bold bg-gradient-to-r from-white via-purple-200 to-blue-200 bg-clip-text text-transparent">
+                    Choose Your Growth Strategy
+                </h2>
+                <p class="text-lg text-slate-300 max-w-3xl mx-auto">
+                    Whether you need direct clients or referral partners, we have the proven campaigns to scale your revenue predictably.
+                </p>
+                <div class="inline-block bg-gradient-to-r from-purple-500 to-blue-500 text-white px-4 py-2 rounded-full text-sm font-medium animate-pulse">
+                    🚀 Start Scaling with Predictable Demand
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Service 1 -->
+                <div class="bg-slate-800/80 backdrop-blur-sm border border-slate-600 rounded-lg overflow-hidden hover:border-purple-400/50 transition-all duration-500 hover:scale-105 hover-lift">
+                    <div class="p-6 text-center">
+                        <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                            <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Direct Job Campaigns</h3>
+                        <p class="text-sm text-slate-300 mb-6">Target decision-makers who need your services right now. Perfect for winning new clients directly.</p>
+                        
+                        <ul class="space-y-2 mb-6 text-left">
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Custom prospect research</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Personalized outreach sequences</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>A/B tested messaging</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Real-time optimization</span>
+                            </li>
+                        </ul>
+
+                        <div class="border-t border-slate-700 pt-4">
+                            <div class="text-2xl font-bold text-white mb-4">$2,000/month</div>
+                            <button onclick="scrollToCalendar()" class="w-full gradient-purple-blue text-white py-3 rounded-lg hover:shadow-lg transition-all">
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 2 - Most Popular -->
+                <div class="relative bg-slate-800/80 backdrop-blur-sm border-2 border-purple-500 rounded-lg overflow-hidden md:scale-105 shadow-2xl ring-2 ring-purple-500/20 transition-all duration-500 hover:scale-110 hover-lift">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <div class="gradient-purple-blue text-white px-3 py-1 rounded-full text-xs font-bold animate-pulse">Most Popular</div>
+                    </div>
+                    <div class="p-6 text-center">
+                        <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                            <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Full-Service Management</h3>
+                        <p class="text-sm text-slate-300 mb-6">Includes direct job campaigns and referral partnership campaigns. We handle everything so you can focus on closing deals.</p>
+                        
+                        <ul class="space-y-2 mb-6 text-left">
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Complete campaign management</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>2x outreach volume included</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Dedicated account manager</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Weekly performance reports</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Continuous optimization</span>
+                            </li>
+                        </ul>
+
+                        <div class="border-t border-slate-700 pt-4">
+                            <div class="text-2xl font-bold text-white mb-4">$3,500/month</div>
+                            <button onclick="scrollToCalendar()" class="w-full gradient-purple-blue text-white py-3 rounded-lg hover:shadow-lg transition-all">
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-slate-800/80 backdrop-blur-sm border border-slate-600 rounded-lg overflow-hidden hover:border-purple-400/50 transition-all duration-500 hover:scale-105 hover-lift">
+                    <div class="p-6 text-center">
+                        <div class="w-16 h-16 mx-auto gradient-purple-blue rounded-xl flex items-center justify-center mb-4">
+                            <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Referral Partnership Campaigns</h3>
+                        <p class="text-sm text-slate-300 mb-6">Connect with businesses who can send you consistent, high-quality referrals month after month.</p>
+                        
+                        <ul class="space-y-2 mb-6 text-left">
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Partner ecosystem mapping</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Relationship-building sequences</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Joint venture proposals</span>
+                            </li>
+                            <li class="flex items-start text-sm text-slate-300">
+                                <div class="w-2 h-2 gradient-purple-blue rounded-full mr-3 mt-2 flex-shrink-0"></div>
+                                <span>Partnership tracking</span>
+                            </li>
+                        </ul>
+
+                        <div class="border-t border-slate-700 pt-4">
+                            <div class="text-2xl font-bold text-white mb-4">$2,000/month</div>
+                            <button onclick="scrollToCalendar()" class="w-full gradient-purple-blue text-white py-3 rounded-lg hover:shadow-lg transition-all">
+                                Get Started
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Special Offers -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-6xl mx-auto">
+                <!-- Low-Risk Offer -->
+                <div class="relative bg-gradient-to-br from-green-900/40 to-emerald-800/40 border-green-400 border-2 shadow-2xl rounded-lg p-6 hover:scale-105 transition-all">
+                    <div class="absolute -top-2 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-gradient-to-r from-green-400 to-emerald-500 text-white px-4 py-1 rounded-full text-xs font-medium animate-bounce">LIMITED TIME</div>
+                    </div>
+                    <div class="text-center space-y-3">
+                        <div class="text-xl font-bold text-white">Low-Risk Lead Generation</div>
+                        <div class="text-sm text-green-200">Only 60 day commitment</div>
+                        <div class="text-xs text-green-300">Pay per lead with minimal upfront investment</div>
+                        <div class="py-3">
+                            <div class="flex items-center justify-center space-x-6">
+                                <div class="text-center">
+                                    <div class="text-xl font-bold text-white">$200</div>
+                                    <div class="text-xs text-green-200">per lead</div>
+                                </div>
+                                <div class="w-px h-10 bg-green-500/30"></div>
+                                <div class="text-center">
+                                    <div class="text-xl font-bold text-white">$1,000</div>
+                                    <div class="text-xs text-green-200">deposit to start</div>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="scrollToCalendar()" class="bg-gradient-to-r from-green-400 to-emerald-500 hover:from-green-500 hover:to-emerald-600 text-white px-8 py-3 text-sm font-medium w-full rounded-lg">
+                            Claim Offer
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Whale Campaign -->
+                <div class="relative bg-gradient-to-br from-orange-900/40 to-red-800/40 border-orange-400 border-2 shadow-2xl rounded-lg p-6 hover:scale-105 transition-all">
+                    <div class="absolute -top-2 left-1/2 transform -translate-x-1/2">
+                        <div class="bg-gradient-to-r from-orange-400 to-red-500 text-white px-4 py-1 rounded-full text-xs font-medium animate-bounce" style="animation-delay: 0.5s;">10X RESULTS</div>
+                    </div>
+                    <div class="text-center space-y-3">
+                        <div class="text-xl font-bold text-white">Whale Campaign</div>
+                        <div class="text-sm text-orange-200">10x outreach volume • 10x leads expected</div>
+                        <div class="text-xs text-orange-300">Includes both referral and direct job campaigns</div>
+                        <div class="text-sm text-orange-300 mb-2">
+                            <div class="font-medium">up to 70,000 businesses</div>
+                            <div class="font-mono font-bold text-orange-400">contacted each month</div>
+                        </div>
+                        <div class="py-3">
+                            <div class="flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="text-xl font-bold text-white">$5,000</div>
+                                    <div class="text-xs text-orange-200">per month</div>
+                                </div>
+                            </div>
+                        </div>
+                        <button onclick="scrollToCalendar()" class="bg-gradient-to-r from-orange-400 to-red-500 hover:from-orange-500 hover:to-red-600 text-white px-8 py-3 text-sm font-medium w-full rounded-lg">
+                            Get 10x Results
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="py-20 bg-slate-900 border-t-2 border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-4 mb-16 animate-fade-in-up">
+                <h2 class="text-4xl font-bold text-white">Real Results from Real Businesses</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    See how we've helped businesses like yours build predictable, profitable lead generation systems.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- FloodPros -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">FloodPros, USA</h3>
+                            <p class="text-slate-300">Restoration Services • Bradenton, Florida</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">$1M+ in new revenue</div>
+                            <div class="text-slate-300">in first year</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Built a systematic referral partnership campaign that transformed FloodPros from storm-dependent revenue to a predictable multi 7-figure revenue stream through strategic partnerships.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">213</div>
+                                <div class="text-xs text-slate-400">Referral Partner Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">55</div>
+                                <div class="text-xs text-slate-400">Official Partnerships</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">71x</div>
+                                <div class="text-xs text-slate-400">ROI</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Western Montana Roofing -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">Western Montana Roofing</h3>
+                            <p class="text-slate-300">Roofing Services • Missoula, Montana</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">$1.5M in new pipeline</div>
+                            <div class="text-slate-300">in 2 months</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Built a three-pronged campaign strategy generating direct commercial opportunities, referral partnerships, and reactivating cold prospects simultaneously.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">29</div>
+                                <div class="text-xs text-slate-400">Direct Opportunities</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">47</div>
+                                <div class="text-xs text-slate-400">Referral Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">12</div>
+                                <div class="text-xs text-slate-400">Reactivated Projects</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lower Mainland Roofing -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">Lower Mainland Roofing</h3>
+                            <p class="text-slate-300">Commercial Roofing • British Columbia</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">$8M in New Work</div>
+                            <div class="text-slate-300">in 6 months</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Generated 260 qualified commercial roofing leads resulting in $4M in proposals within the first 10 days, scaling to nearly $8M in contracted work within 6 months.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">260</div>
+                                <div class="text-xs text-slate-400">Qualified Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">$8M</div>
+                                <div class="text-xs text-slate-400">Proposal Value</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">$1.8M</div>
+                                <div class="text-xs text-slate-400">Largest Deal</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Icon Fire Prevention Inc. -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">Icon Fire Prevention Inc.</h3>
+                            <p class="text-slate-300">Hood Cleaning Services • Corona, CA</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">112 Leads in 2 Months</div>
+                            <div class="text-slate-300">73% closed rate</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Booked 112 commercial kitchen leads seeking hood cleaning services in the first two months. 73% of the opportunities closed into recurring hood cleaning clients, on average requiring services every 2-3 months. Rapidly growing client's business model into new territories and hiring additional service technicians to handle growing customer base.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">112</div>
+                                <div class="text-xs text-slate-400">Qualified Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">73%</div>
+                                <div class="text-xs text-slate-400">Close Rate</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">2-3x</div>
+                                <div class="text-xs text-slate-400">Monthly Recurring</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Treasure State Kitchen Exhaust Services -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">Treasure State Kitchen Exhaust Services</h3>
+                            <p class="text-slate-300">Hood Cleaning Services • Helena, Montana</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">59 Leads in 3 Months</div>
+                            <div class="text-slate-300">64% closed rate</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Despite being located in a rural area with low volumes of commercial kitchens in their service region, we were still able to drive them 59 commercial kitchen leads seeking hood cleaning services in the first 3 months with our cold email and call center systems. Client successfully closed 64% of the leads into recurring hood cleaning clients and are growing their business operation quickly using our systems.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">59</div>
+                                <div class="text-xs text-slate-400">Qualified Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">64%</div>
+                                <div class="text-xs text-slate-400">Close Rate</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">Rural</div>
+                                <div class="text-xs text-slate-400">Market Success</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Airlite Hood Cleaning -->
+                <div class="bg-slate-800 border border-slate-700 rounded-lg overflow-hidden hover:shadow-xl transition-all hover-lift">
+                    <div class="p-8 space-y-6">
+                        <div class="space-y-2">
+                            <h3 class="text-xl font-bold text-white">Airlite Hood Cleaning</h3>
+                            <p class="text-slate-300">Kitchen Exhaust Cleaning Services • Nashville, Tennessee</p>
+                        </div>
+                        <div class="space-y-2">
+                            <div class="text-2xl font-bold gradient-text-purple-blue">77 Leads in 2 Months</div>
+                            <div class="text-slate-300">52% closed rate</div>
+                        </div>
+                        <p class="text-slate-300 leading-relaxed">Generated the client 77 hood cleaning leads with commercial kitchens seeking their recurring services in the first two months. Airlite closed 52% of their leads into new clients.</p>
+                        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-600">
+                            <div class="text-center">
+                                <div class="font-bold text-white">77</div>
+                                <div class="text-xs text-slate-400">Qualified Leads</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">52%</div>
+                                <div class="text-xs text-slate-400">Close Rate</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="font-bold text-white">2 Mo</div>
+                                <div class="text-xs text-slate-400">Time Frame</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-choose-us-section" class="bg-slate-800 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-4xl font-bold text-white mb-6">Why Businesses Choose Leads Local</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    Compare the real costs and benefits of building in-house vs. partnering with proven experts.
+                </p>
+            </div>
+
+            <div class="bg-slate-900 rounded-lg overflow-hidden mb-12 hover-lift">
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-6 border-b border-slate-700"></div>
+                    <div class="p-6 border-b border-l border-slate-700 bg-slate-800/50">
+                        <h3 class="text-lg font-semibold text-slate-300 text-center">In-House SDR Team</h3>
+                    </div>
+                    <div class="p-6 border-b border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20 animate-gradient-shift">
+                        <h3 class="text-lg font-semibold text-white text-center">Leads Local</h3>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-4 border-b border-slate-700">
+                        <div class="font-medium text-white">Time to Launch</div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-slate-800/50">
+                        <div class="text-slate-300 flex items-center">
+                            <svg class="h-4 w-4 text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                            3-6 months to hire & train
+                        </div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+                        <div class="text-white flex items-center">
+                            <svg class="h-4 w-4 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Launch in 14-21 days
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-4 border-b border-slate-700">
+                        <div class="font-medium text-white">Monthly Cost</div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-slate-800/50">
+                        <div class="text-slate-300 flex items-center">
+                            <svg class="h-4 w-4 text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                            $8K-15K+ (salary + benefits)
+                        </div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+                        <div class="text-white flex items-center">
+                            <svg class="h-4 w-4 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Starting at $2,000/month
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-4 border-b border-slate-700">
+                        <div class="font-medium text-white">Results Guarantee</div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-slate-800/50">
+                        <div class="text-slate-300 flex items-center">
+                            <svg class="h-4 w-4 text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                            No guarantees
+                        </div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+                        <div class="text-white flex items-center">
+                            <svg class="h-4 w-4 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Guaranteed results
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-4 border-b border-slate-700">
+                        <div class="font-medium text-white">Expertise Level</div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-slate-800/50">
+                        <div class="text-slate-300 flex items-center">
+                            <svg class="h-4 w-4 text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                            Learning on your dime
+                        </div>
+                    </div>
+                    <div class="p-4 border-b border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+                        <div class="text-white flex items-center">
+                            <svg class="h-4 w-4 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Proven systems & experience
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-3 gap-0">
+                    <div class="p-4 border-slate-700">
+                        <div class="font-medium text-white">Scalability</div>
+                    </div>
+                    <div class="p-4 border-l border-slate-700 bg-slate-800/50">
+                        <div class="text-slate-300 flex items-center">
+                            <svg class="h-4 w-4 text-red-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                            Limited by team size
+                        </div>
+                    </div>
+                    <div class="p-4 border-l border-slate-700 bg-gradient-to-r from-purple-900/20 to-blue-900/20">
+                        <div class="text-white flex items-center">
+                            <svg class="h-4 w-4 text-green-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                            Unlimited scaling potential
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold text-white mb-8 text-center animate-fade-in-up">What Makes Us Different</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center hover-lift">
+                        <div class="w-12 h-12 mx-auto bg-gradient-to-r from-purple-600 to-blue-600 rounded-full flex items-center justify-center mb-4 animate-gradient-shift">
+                            <svg class="h-6 w-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                        </div>
+                        <p class="text-slate-300 font-medium">ROI-focused metrics, not vanity numbers</p>
+                    </div>
+                    <div class="text-center hover-lift">
+                        <div class="w-12 h-12 mx-auto bg-gradient-to-r from-purple-600 to-blue-600 rounded-full flex items-center justify-center mb-4 animate-gradient-shift">
+                            <svg class="h-6 w-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                        </div>
+                        <p class="text-slate-300 font-medium">Industry-specific targeting & messaging</p>
+                    </div>
+                    <div class="text-center hover-lift">
+                        <div class="w-12 h-12 mx-auto bg-gradient-to-r from-purple-600 to-blue-600 rounded-full flex items-center justify-center mb-4 animate-gradient-shift">
+                            <svg class="h-6 w-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                            </svg>
+                        </div>
+                        <p class="text-slate-300 font-medium">Transparent reporting with full accountability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-slate-700 border-t-4 border-purple-500 relative overflow-hidden">
+        <div class="absolute inset-0 overflow-hidden">
+            <div class="absolute -top-20 -left-20 w-40 h-40 bg-purple-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute -bottom-20 -right-20 w-60 h-60 bg-blue-500/10 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-16 animate-fade-in-up">
+                    <h2 class="text-5xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent mb-4">
+                        Frequently Asked Questions
+                    </h2>
+                    <p class="text-xl text-gray-300">
+                        Get answers to the most common questions about our lead generation service
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- FAQ 1 -->
+                    <div class="bg-slate-800 rounded-lg border-2 border-slate-600 overflow-hidden hover:border-purple-500 transition-all">
+                        <button onclick="toggleFAQ(1)" class="w-full px-6 py-5 text-left flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white pr-4">What makes you different from HomeAdvisor or Angi?</h3>
+                            <svg id="faq-icon-1" class="w-5 h-5 text-purple-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="faq-content-1" class="hidden px-6 pb-5">
+                            <div class="border-t border-purple-500/30 pt-4">
+                                <p class="text-gray-300 leading-relaxed">Those companies sell the same lead to multiple contractors. We deliver exclusive leads straight to your inbox that are yours alone. No bidding wars, no wasted time.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="bg-slate-800 rounded-lg border-2 border-slate-600 overflow-hidden hover:border-purple-500 transition-all">
+                        <button onclick="toggleFAQ(2)" class="w-full px-6 py-5 text-left flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white pr-4">What if my market is already taken?</h3>
+                            <svg id="faq-icon-2" class="w-5 h-5 text-purple-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="faq-content-2" class="hidden px-6 pb-5">
+                            <div class="border-t border-purple-500/30 pt-4">
+                                <p class="text-gray-300 leading-relaxed">We only work with one client per niche per market. If your spot is open, you can lock it in before your competitor does. Once it's taken, it's gone.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="bg-slate-800 rounded-lg border-2 border-slate-600 overflow-hidden hover:border-purple-500 transition-all">
+                        <button onclick="toggleFAQ(3)" class="w-full px-6 py-5 text-left flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white pr-4">How soon will I see results?</h3>
+                            <svg id="faq-icon-3" class="w-5 h-5 text-purple-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="faq-content-3" class="hidden px-6 pb-5">
+                            <div class="border-t border-purple-500/30 pt-4">
+                                <p class="text-gray-300 leading-relaxed">Most clients start seeing qualified leads in the first 2–3 weeks after launch. Some close deals within the first 30 days.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="bg-slate-800 rounded-lg border-2 border-slate-600 overflow-hidden hover:border-purple-500 transition-all">
+                        <button onclick="toggleFAQ(4)" class="w-full px-6 py-5 text-left flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white pr-4">What if this doesn't work in my industry?</h3>
+                            <svg id="faq-icon-4" class="w-5 h-5 text-purple-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="faq-content-4" class="hidden px-6 pb-5">
+                            <div class="border-t border-purple-500/30 pt-4">
+                                <p class="text-gray-300 leading-relaxed">We've generated $53M+ in closed deals across 30+ industries. During your Growth Audit, we'll show you data from your niche before you commit.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 5 -->
+                    <div class="bg-slate-800 rounded-lg border-2 border-slate-600 overflow-hidden hover:border-purple-500 transition-all">
+                        <button onclick="toggleFAQ(5)" class="w-full px-6 py-5 text-left flex justify-between items-center">
+                            <h3 class="text-lg font-semibold text-white pr-4">Are the leads really qualified?</h3>
+                            <svg id="faq-icon-5" class="w-5 h-5 text-purple-400 transform transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="faq-content-5" class="hidden px-6 pb-5">
+                            <div class="border-t border-purple-500/30 pt-4">
+                                <p class="text-gray-300 leading-relaxed">Absolutely. Every lead has replied to our outreach showing interest and are either seeking a quote, a call, or an in-person meeting. These aren't cold lists, they're warm opportunities ready to convert.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scarcity Section -->
+    <section id="scarcity" class="bg-slate-900 py-16 particle-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-4xl font-bold text-white mb-6">Every Month You Wait Costs You $50,000+</h2>
+                <p class="text-xl text-slate-300 max-w-3xl mx-auto">
+                    While you're thinking it over, your competitors are booking the clients you should be closing. The cost of inaction compounds daily.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gradient-to-r from-red-600 to-orange-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <div class="text-lg text-red-400 mb-2">
+                        <svg class="inline w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                        Missing $50K+ in revenue every quarter you wait
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gradient-to-r from-red-600 to-orange-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                        </svg>
+                    </div>
+                    <div class="text-lg text-red-400 mb-2">
+                        <svg class="inline w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                        Your competitors are booking YOUR ideal clients right now
+                    </div>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 mx-auto bg-gradient-to-r from-red-600 to-orange-600 rounded-full flex items-center justify-center mb-6">
+                        <svg class="h-8 w-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/>
+                        </svg>
+                    </div>
+                    <div class="text-lg text-red-400 mb-2">
+                        <svg class="inline w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                        6-month delay = losing 2+ years of compound growth
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="bg-gradient-to-r from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-lg p-8 hover-glow">
+                    <h3 class="text-2xl font-bold text-white mb-4">Limited Availability by Market</h3>
+                    <p class="text-lg text-slate-300 mb-4">
+                        We only work with one business per niche in each market to avoid conflicts of interest.
+                    </p>
+                    <p class="text-lg mb-6 bg-gradient-to-r from-pink-400 via-purple-400 to-pink-400 bg-clip-text text-transparent font-semibold">
+                        Once a market is taken, it's closed. Secure your spot before your competitor does.
+                    </p>
+                    <button onclick="scrollToCalendar()" class="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-all duration-300 hover:scale-105 hover:shadow-lg">
+                        See If Your Market Is Available
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="book-calendar" class="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 border-t-2 border-purple-500">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12 animate-fade-in-up">
+                <h2 class="text-4xl font-bold text-white mb-6">Book My Revenue Growth Strategy Call</h2>
+                <p class="text-xl text-slate-300 max-w-2xl mx-auto">
+                    Schedule your free consultation to see how we can transform your lead generation into a predictable revenue stream.
+                </p>
+            </div>
+
+            <div class="bg-slate-800 rounded-lg p-8 border border-slate-700 shadow-2xl">
+                <div style="min-height: 700px;">
+                    <iframe src="https://link.leadslocal.io/widget/booking/zYbGc4mRpMB7R82hT9p8" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="zYbGc4mRpMB7R82hT9p8_1763603821246"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8 text-purple-500" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                        </svg>
+                        <span class="text-xl font-bold">
+                            <span class="text-white">Leads</span><span class="text-purple-500">Local</span>
+                        </span>
+                    </div>
+                    <p class="text-slate-400 text-sm">
+                        Qualified leads delivered straight to your inbox.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">Direct Job Campaigns</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">Referral Partnerships</a></li>
+                        <li><a href="#services" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">Full-Service Management</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="/case-studies" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">Case Studies</a></li>
+                        <li><a href="#how-it-works-section" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">How It Works</a></li>
+                        <li><a href="#book-calendar" class="text-slate-400 hover:text-purple-400 text-sm transition-colors">Book a free consultation</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Contact</h3>
+                    <ul class="space-y-2">
+                        <li class="text-slate-400 text-sm">support@leadslocal.io</li>
+                        <li class="text-slate-400 text-sm">(949) 990-5080</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-800 pt-8 text-center text-slate-400 text-sm">
+                <p>&copy; 2025 Leads Local. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Smooth scroll to calendar
+        function scrollToCalendar() {
+            document.getElementById('book-calendar').scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        }
+
+        // Counter animation for leads
+        let leadsCount = 27981;
+        function updateLeadsCounter() {
+            const increment = Math.random() < 0.8 ? 1 : 2;
+            leadsCount += increment;
+            document.getElementById('leads-counter').textContent = leadsCount.toLocaleString();
+        }
+        
+        setInterval(updateLeadsCounter, Math.random() * 4000 + 2000);
+
+        // FAQ toggle function
+        function toggleFAQ(index) {
+            const content = document.getElementById(`faq-content-${index}`);
+            const icon = document.getElementById(`faq-icon-${index}`);
+            
+            if (content.classList.contains('hidden')) {
+                content.classList.remove('hidden');
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                content.classList.add('hidden');
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for scroll animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const animatedElements = document.querySelectorAll('.animate-fade-in-up');
+            animatedElements.forEach(el => observer.observe(el));
+        });
+    </script>
+
+    <!-- Added LeadsLocal booking widget script -->
+    <script src="https://link.leadslocal.io/js/form_embed.js" type="text/javascript"></script>
+
+</body>
+</html>
